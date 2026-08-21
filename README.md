@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # asdf-loki-logcli ![Build](https://github.com/comdotlinux/asdf-loki-logcli/workflows/Build/badge.svg) ![Lint](https://github.com/comdotlinux/asdf-loki-logcli/workflows/Lint/badge.svg)
@@ -51,6 +53,8 @@ install & manage versions.
 # Contributing
 
 Contributions of any kind welcome! See the [contributing guide](contributing.md).
+
+# Contributors
 
 [Thanks goes to these contributors](https://github.com/comdotlinux/asdf-loki-logcli#contributors)!
 
